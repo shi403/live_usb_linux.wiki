@@ -1,9 +1,9 @@
 Welcome to the live_usb_linux wiki!
 
 # 参考URL
-https://mohlog.com/linux/make-liveusb-writable/
-https://tech.quickguard.jp/posts/debian-live-cd/#uefi--usb%E3%83%A1%E3%83%A2%E3%83%AA
-https://ameblo.jp/yasu-s2000/entry-12831695126.html
+https://mohlog.com/linux/make-liveusb-writable/  
+https://tech.quickguard.jp/posts/debian-live-cd/#uefi--usb%E3%83%A1%E3%83%A2%E3%83%AA  
+https://ameblo.jp/yasu-s2000/entry-12831695126.html  
 
 # CrystalDiskMark result
 
@@ -19,3 +19,9 @@ https://ameblo.jp/yasu-s2000/entry-12831695126.html
 * XIOXIA U301 16GB_20250803083624<br>
 <img height="200" alt="KIOXIA U301 16GB_20250803083624" src="https://github.com/user-attachments/assets/6b0990ad-b32f-44c1-bfb0-1d43498ae03c" /><br>
 
+
+# Puppy Linux
+https://shinobar.net/linux/blog/?viewDetailed=00009  
+
+
+# Linux Mint
