@@ -26,7 +26,15 @@ https://shinobar.net/linux/blog/?viewDetailed=00009
 
 # Linux Mint
 
-``` conf
+``` diff
 # /etc/systemd/journald.conf
-Storage=none
+-#Storage=auto
++Storage=none
 ```
+
+``` diff
+# /etc/systemd/journald.conf
+-#NTP=
++NTP=ntp.nict.jp
+```
+
