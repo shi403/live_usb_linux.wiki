@@ -25,3 +25,8 @@ https://shinobar.net/linux/blog/?viewDetailed=00009
 
 
 # Linux Mint
+
+``` conf
+# /etc/systemd/journald.conf
+Storage=none
+```
